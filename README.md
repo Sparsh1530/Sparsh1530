@@ -2,7 +2,7 @@
 
 **💻Information Technology  Student | Java, Web Dev & AI/ML🤖**
 # 💫 About Me:
-🔭 I’m currently working on: AI-powered full-stack applications, streaming chatbots, and scalable backend systems.<br>><br>🤝 I’m looking to collaborate on: Open-source software, Full-Stack development, and AI integration projects.<br><br>🌱 I’m currently learning: Data Structures & Algorithms, Spring Boot, and Agentic AI.<br><br>💬 Ask me about: Java, Python, Machine Learning, Web Development, and DSA.<br><br>🎯 My Focus: Building practical software solutions and exploring emerging technologies.<br><br>⚡ Fun fact: I enjoy travelling, reading, graphic design, and exploring culinary arts!
+🔭 I’m currently working on: AI-powered full-stack applications, streaming chatbots, and scalable backend systems.<br><br>🤝 I’m looking to collaborate on: Open-source software, Full-Stack development, and AI integration projects.<br><br>🌱 I’m currently learning: Data Structures & Algorithms, Spring Boot, and Agentic AI.<br><br>💬 Ask me about: Java, Python, Machine Learning, Web Development, and DSA.<br><br>🎯 My Focus: Building practical software solutions and exploring emerging technologies.<br><br>⚡ Fun fact: I enjoy travelling, reading, graphic design, and exploring culinary arts!
 
 
 ## 🌐 Socials:
